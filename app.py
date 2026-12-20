@@ -122,7 +122,7 @@ def call_groq(messages, model):
 
 with st.sidebar:
     st.header("⚙️ Configuration")
-    model_name = st.text_input("Groq model", value="llama-3.3-70b-versatile",
+    model_name = st.text_input("Groq model", value="openai/gpt-oss-120b",
                                help="Use a model ID currently available in your Groq account.")
     st.caption("Your API key must be stored in Streamlit Secrets, not in this Python file.")
     st.divider()
