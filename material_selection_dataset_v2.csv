@@ -1,0 +1,23 @@
+Material,Family,Condition,Yield_Strength_MPa,Density_g_cm3,Hardness_HB,Relative_Cost_Rating_1_10
+AISI 1010,Carbon Steel,As-rolled,200,7.87,105,2
+AISI 1018,Carbon Steel,As-rolled,221,7.87,126,2
+AISI 1020,Carbon Steel,Hot rolled,290,7.87,143,2
+AISI 1045,Carbon Steel,Hot rolled,414,7.87,190,3
+AISI 4340,Alloy Steel,Hot rolled,910,7.84,302,5
+AISI 52100,Alloy Steel,Annealed,550,7.87,210,5
+Stainless Steel 302,Stainless Steel,Annealed,234,7.92,160,5
+Stainless Steel 304,Stainless Steel,Annealed,276,8.0,170,5
+Stainless Steel 440C,Stainless Steel,Annealed,462,7.92,255,7
+Aluminium 1100-O,Aluminium Alloy,Annealed,31,2.71,23,2
+Aluminium 2024-T4,Aluminium Alloy,T4,296,2.77,120,5
+Aluminium 6061-T6,Aluminium Alloy,T6,276,2.7,95,3
+Aluminium 7075-T6,Aluminium Alloy,T6,538,2.77,150,7
+Aluminium 7075-O,Aluminium Alloy,Annealed,99,2.77,60,6
+Magnesium HK31XA-O,Magnesium Alloy,Annealed,131,1.83,45,6
+Magnesium HK31XA-H24,Magnesium Alloy,H24,214,1.83,65,6
+Monel 400,Nickel Alloy,Annealed,220,8.83,120,9
+Cupronickel,Copper Alloy,Annealed,110,8.94,90,7
+Oxygen-free Copper,Copper,Annealed,70,8.91,45,6
+90-10 Brass,Copper Alloy,Annealed,58,8.75,55,5
+Aluminium Bronze,Copper Alloy,As-cast,275,8.33,150,8
+Titanium (commercially pure),Titanium,Annealed,275,4.51,160,9
